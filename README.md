@@ -166,3 +166,28 @@ Modifying kernel drivers and manipulating thermal control systems can potentiall
 - https://git.kernel.org/pub/scm/linux/kernel/git/pdx86/platform-drivers-x86.git/commit/?h=for-next&id=46be1453e6e61884b4840a768d1e8ffaf01a4c1c
 
 </details>
+
+---
+
+## Fork — vincentlaloux
+
+This fork is maintained for personal use on **HP OMEN 16-xf0xxx (board: 8BCA)**, which is not yet supported upstream.
+
+### Why this fork
+
+Board `8BCA` is not recognized by the upstream driver, resulting in fans always reported at 0 RPM and no PWM control available. The fix has been submitted upstream via [PR #16](https://github.com/arfelious/omen-fan-control/pull/16) and [issue #14](https://github.com/arfelious/omen-fan-control/issues/14).
+
+### Changes vs upstream
+
+| Change | Status |
+|--------|--------|
+| Add board `8BCA` to `omen_thermal_profile_boards[]` | Pending upstream (PR #16) |
+| Add board `8BCA` to `victus_s_thermal_profile_boards[]` with `omen_v1_thermal_params` | Pending upstream (PR #16) |
+
+### Hardware
+
+- **Model:** HP OMEN by HP Gaming Laptop 16-xf0xxx
+- **Board:** 8BCA
+- **CPU:** AMD Ryzen 7 7840HS
+- **GPU:** NVIDIA RTX 4070 Laptop
+- **OS:** EndeavourOS (Arch Linux), kernel 7.0.3-arch1-2
