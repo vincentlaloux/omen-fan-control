@@ -169,7 +169,7 @@ Modifying kernel drivers and manipulating thermal control systems can potentiall
 
 ---
 
-## Fork — vincentlaloux
+## Fork - vincentlaloux
 
 This fork is maintained for personal use on **HP OMEN 16-xf0xxx (board: 8BCA)**, which is not yet supported upstream.
 
